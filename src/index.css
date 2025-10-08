@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  background-color: #f5f6fa;
+}
+
+.todo-create {
+  position: relative;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  margin-top: 230px;
+  transition: all 0.2s ease;
+}
+
+.todo-input {
+  width: 100%;
+  padding: 14px 50px 14px 16px; /* sağa ikon boşluğu */
+  border: 1px solid #dcdde1;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.todo-edit{
+  padding: 6px 20px 6px 16px;
+  border: 1px solid #dcdde1;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: 0.2s ease;
+}
+
+.todo-edit:focus {
+  border-color: #00a8ff;
+  box-shadow: 0 3px 10px rgba(0,168,255,0.1);
+}
+
+.todo-create:focus-within {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+}
+
+.todo-input:focus {
+  border-color: #00a8ff;
+  box-shadow: 0 3px 10px rgba(0,168,255,0.1);
+}
+
+.todo-button {
+  position: absolute;
+  right: 12px;
+  font-size: 26px;
+  color: #00a8ff;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.todo-button:hover {
+  transform: scale(1.1);
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.todo-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  margin: 16px 0px 0px 0px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: all 0.25s ease;
+  width: 90%;
+}
+
+.todo-div:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-color: #00a8ff;
+}
+
+.todo-div div:first-child {
+  font-size: 16px;
+  color: #2f3640;
+  letter-spacing: 0.2px;
+}
+
+.todo-icon {
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 12px;
+  color: #7f8fa6;
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.todo-icon:hover {
+  color: #00a8ff;
+  transform: scale(1.15);
+}
+
+.todo-icon.remove:hover {
+  color: red;
+  transform: scale(1.15);
+}
